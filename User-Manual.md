@@ -2,6 +2,11 @@
 
 This guide provides general instructions for users on how to install and use our application.
 
+## Known Issues
+
+- There is currently an issue with the ready-made release apk.
+- The web version is currently very slow (almost unusable) because our encryption library is very slow in the web.
+
 ## Setup
 
 **Please Note:**
