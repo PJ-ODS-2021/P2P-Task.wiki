@@ -4,6 +4,7 @@ This guide provides general instructions for users on how to install and use our
 
 ## Setup
 
+**Please Note:**
 If you don't want to go through the hassle of installation, you can also download ready-made binaries from the [releases](https://github.com/PJ-ODS-2021/P2P-Task/releases) and install them on the appropriate devices. The most recent version of the web app is always reachable [here](https://pj-ods-2021.github.io/P2P-Task/).
 
 Follow the instruction on <https://flutter.dev/docs/get-started/install> to install flutter.
